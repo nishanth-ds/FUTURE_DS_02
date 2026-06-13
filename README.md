@@ -83,33 +83,33 @@ More than 7,000 customer records were analyzed to identify retention trends and 
 
 ### Churn Distribution
 
-![Churn Distribution](screenshots/01_churn_distribution.png)
+![Churn Distribution](screenshots/01_churn_overview.png)
 
 ### Churn by Contract Type
 
-![Contract Analysis](screenshots/02_contract_analysis.png)
+![Contract Analysis](screenshots/02_churn_by_contract.png)
 
 ### Customer Tenure Analysis
 
-![Tenure Analysis](screenshots/03_tenure_analysis.png)
+![Tenure Analysis](screenshots/03_churn_by_tenure.png)
 
 ### Monthly Charges Analysis
 
-![Monthly Charges](screenshots/04_monthly_charges.png)
+![Monthly Charges](screenshots/05_monthly_charges.png)
 
 ### Correlation Heatmap
 
-![Correlation Heatmap](screenshots/05_correlation_heatmap.png)
+![Correlation Heatmap](screenshots/04_cohort_heatmap.png)
 
 ### Customer Retention Dashboard
 
-![Customer Retention Dashboard](screenshots/06_dashboard.png)
+![Customer Retention Dashboard](screenshots/06_churn_reasons.png)
 
 ## Customer Retention Dashboard
 
 The dashboard provides a consolidated view of customer retention metrics, churn trends, contract performance, tenure distribution, and customer risk indicators.
 
-![Customer Retention Dashboard](screenshots/06_dashboard.png)
+![Customer Retention Dashboard](screenshots/06_churn_reasons.png)
 
 ## Conclusion
 
@@ -122,3 +122,4 @@ The analysis successfully identified key churn drivers, customer retention trend
 Nishanth Y Poojary
 
 Future Interns – Data Science & Analytics Internship
+
